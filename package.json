@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ProfessionalCoder2000/resource.mgmt.git"
+    "url": "git+https://github.com/LimBoonKiatCalvin/resource-mgmt.git"
   },
   "keywords": [],
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/ProfessionalCoder2000/resource.mgmt/issues"
+    "url": "https://github.com/LimBoonKiatCalvin/resource-mgmt/issues"
   },
-  "homepage": "https://github.com/ProfessionalCoder2000/resource.mgmt#readme",
+  "homepage": "https://github.com/LimBoonKiatCalvin/resource-mgmt#readme",
   "dependencies": {
     "body-parser": "^2.4.0",
     "express": "^5.3.0",
